@@ -2,7 +2,7 @@
 
 # 如何clone
 ```bash
-git clone --recurse-submodules https://github.com/Codevolve-bilibili/DataBase%20Manager.git
+git clone --recurse-submodules https://github.com/Codevolve-bilibili/DataBase-Manager.git
 ```
 
 # 如何编译
