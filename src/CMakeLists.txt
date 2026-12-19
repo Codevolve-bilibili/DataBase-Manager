@@ -1,4 +1,4 @@
-add_library(DataBaseManagerLib STATIC
+add_library(DataBaseManagerLib SHARED
     database.cpp
 )
 
@@ -10,7 +10,7 @@ target_include_directories(DataBaseManagerLib
 )
 
 target_link_libraries(DataBaseManagerLib
-    PUBLIC
+    PRIVATE
         fmt::fmt
         spdlog::spdlog
 )
